@@ -1,0 +1,30 @@
+{
+    "model": "ViT-B/16",
+    "weights": "IMAGENET1K_V1",
+    "weights_url": "https://download.pytorch.org/models/vit_b_16-c867db91.pth",
+    "feature_count": 768,
+    "frozen": true,
+    "classification_head_removed": true,
+    "torch_version": "2.11.0+cu128",
+    "torchvision_version": "0.26.0+cu128",
+    "preprocessing": {
+        "input": "original RGB image",
+        "resize": [
+            224,
+            224
+        ],
+        "interpolation": "bilinear",
+        "antialias": true,
+        "pixel_scaling": "[0, 1]",
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    }
+}

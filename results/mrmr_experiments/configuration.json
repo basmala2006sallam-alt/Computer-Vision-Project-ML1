@@ -1,0 +1,23 @@
+{
+    "package": "mrmr-selection",
+    "version": "0.2.8",
+    "function": "mrmr_classif",
+    "relevance": "ANOVA F-statistic",
+    "redundancy": "Absolute Pearson correlation",
+    "redundancy_floor": 0.001,
+    "redundancy_aggregation": "mean",
+    "score": "F-statistic / mean redundancy",
+    "fit_split": "TRAIN",
+    "selection_split": "VAL",
+    "input_feature_set": "all",
+    "original_feature_count": 2966,
+    "candidate_feature_counts": [
+        20,
+        50,
+        100
+    ],
+    "classifier_k": 15,
+    "metric": "cosine",
+    "standardization": "After selection, fit on TRAIN only",
+    "n_jobs": 1
+}

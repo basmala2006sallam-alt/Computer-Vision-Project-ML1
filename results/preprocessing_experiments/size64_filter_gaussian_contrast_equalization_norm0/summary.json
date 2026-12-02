@@ -1,0 +1,23 @@
+{
+    "experiment": "size64_filter_gaussian_contrast_equalization_norm0",
+    "size": 64,
+    "filter_type": "gaussian",
+    "contrast_type": "equalization",
+    "normalize": false,
+    "number_of_features": 2098,
+    "correct_predictions": 71,
+    "incorrect_predictions": 665,
+    "validation_accuracy_percent": 9.646739130434783,
+    "train_preprocessing_ms_per_image": 1.4852673917314108,
+    "val_preprocessing_ms_per_image": 1.5026832877439396,
+    "train_extraction_ms_per_image": 10.526559069366277,
+    "val_extraction_ms_per_image": 10.622358560953137,
+    "mean_preprocessing_ms_per_image": 1.4887505709339166,
+    "mean_extraction_ms_per_image": 10.54571896768365,
+    "total_feature_processing_ms_per_image": 12.034469538617566,
+    "standardization_seconds": 0.16301870002644137,
+    "prediction_total_seconds": 0.6552907000295818,
+    "prediction_ms_per_image": 0.8903406250401926,
+    "train_feature_memory_bytes": 24706048,
+    "val_feature_memory_bytes": 6176512
+}

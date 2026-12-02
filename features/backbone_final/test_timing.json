@@ -1,0 +1,13 @@
+{
+    "split": "TEST",
+    "number_of_images": 3669,
+    "number_of_features": 768,
+    "device": "cuda",
+    "batch_size": 8,
+    "preprocessing_total_seconds": 32.086948599724565,
+    "extraction_total_seconds": 36.88864880084293,
+    "total_wall_seconds": 69.14291130000493,
+    "preprocessing_ms_per_image": 8.745420714015962,
+    "extraction_ms_per_image": 10.054142491371744,
+    "feature_matrix_bytes": 11271168
+}

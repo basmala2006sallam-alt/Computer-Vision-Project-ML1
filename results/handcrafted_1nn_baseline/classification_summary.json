@@ -1,0 +1,29 @@
+{
+    "feature_set": "all_handcrafted",
+    "number_of_features": 8434,
+    "classifier": "1-NN from scratch",
+    "distance": "Euclidean",
+    "standardization": "TRAIN statistics only",
+    "preprocessing": {
+        "size": 128,
+        "filter_type": "none",
+        "contrast_type": "none",
+        "normalize": false
+    },
+    "train_images": 2944,
+    "val_images": 736,
+    "number_of_classes": 37,
+    "correct_predictions": 52,
+    "incorrect_predictions": 684,
+    "validation_accuracy": 0.07065217391304347,
+    "validation_accuracy_percent": 7.065217391304348,
+    "train_preprocessing_ms_per_image": 4.670577548376573,
+    "val_preprocessing_ms_per_image": 5.529984917935192,
+    "train_extraction_ms_per_image": 34.948608355890705,
+    "val_extraction_ms_per_image": 40.91994048940251,
+    "standardization_seconds": 0.6944335000007413,
+    "prediction_total_seconds": 101.5468375000055,
+    "prediction_ms_per_image": 137.97124660326833,
+    "train_feature_memory_bytes": 99318784,
+    "val_feature_memory_bytes": 24829696
+}

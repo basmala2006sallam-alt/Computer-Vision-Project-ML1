@@ -1,0 +1,182 @@
+[
+    {
+        "split": "TRAIN",
+        "number_of_images": 2944,
+        "number_of_classes": 37,
+        "preprocessing_total_seconds": 3.942621200112626,
+        "extraction_total_seconds": 29.540635599638335,
+        "total_wall_seconds": 44.47572420001961,
+        "preprocessing_ms_per_image": 1.33920557069043,
+        "extraction_ms_per_image": 10.03418328792063,
+        "feature_sets": {
+            "colour": {
+                "shape": [
+                    2944,
+                    88
+                ],
+                "number_of_features": 88,
+                "memory_bytes": 1036288
+            },
+            "lbp": {
+                "shape": [
+                    2944,
+                    170
+                ],
+                "number_of_features": 170,
+                "memory_bytes": 2001920
+            },
+            "glcm": {
+                "shape": [
+                    2944,
+                    40
+                ],
+                "number_of_features": 40,
+                "memory_bytes": 471040
+            },
+            "hog": {
+                "shape": [
+                    2944,
+                    1764
+                ],
+                "number_of_features": 1764,
+                "memory_bytes": 20772864
+            },
+            "pooled_hog": {
+                "shape": [
+                    2944,
+                    36
+                ],
+                "number_of_features": 36,
+                "memory_bytes": 423936
+            },
+            "all_handcrafted": {
+                "shape": [
+                    2944,
+                    2098
+                ],
+                "number_of_features": 2098,
+                "memory_bytes": 24706048
+            }
+        }
+    },
+    {
+        "split": "VAL",
+        "number_of_images": 736,
+        "number_of_classes": 37,
+        "preprocessing_total_seconds": 0.9966966005740687,
+        "extraction_total_seconds": 7.252542699687183,
+        "total_wall_seconds": 10.936972499999683,
+        "preprocessing_ms_per_image": 1.3542073377365065,
+        "extraction_ms_per_image": 9.853998233270628,
+        "feature_sets": {
+            "colour": {
+                "shape": [
+                    736,
+                    88
+                ],
+                "number_of_features": 88,
+                "memory_bytes": 259072
+            },
+            "lbp": {
+                "shape": [
+                    736,
+                    170
+                ],
+                "number_of_features": 170,
+                "memory_bytes": 500480
+            },
+            "glcm": {
+                "shape": [
+                    736,
+                    40
+                ],
+                "number_of_features": 40,
+                "memory_bytes": 117760
+            },
+            "hog": {
+                "shape": [
+                    736,
+                    1764
+                ],
+                "number_of_features": 1764,
+                "memory_bytes": 5193216
+            },
+            "pooled_hog": {
+                "shape": [
+                    736,
+                    36
+                ],
+                "number_of_features": 36,
+                "memory_bytes": 105984
+            },
+            "all_handcrafted": {
+                "shape": [
+                    736,
+                    2098
+                ],
+                "number_of_features": 2098,
+                "memory_bytes": 6176512
+            }
+        }
+    },
+    {
+        "split": "TEST",
+        "number_of_images": 3669,
+        "number_of_classes": 37,
+        "preprocessing_total_seconds": 4.148827800177969,
+        "extraction_total_seconds": 24.458392198488582,
+        "total_wall_seconds": 52.291173700010404,
+        "preprocessing_ms_per_image": 1.130778904382112,
+        "extraction_ms_per_image": 6.666228454207845,
+        "feature_sets": {
+            "colour": {
+                "shape": [
+                    3669,
+                    88
+                ],
+                "number_of_features": 88,
+                "memory_bytes": 1291488
+            },
+            "lbp": {
+                "shape": [
+                    3669,
+                    170
+                ],
+                "number_of_features": 170,
+                "memory_bytes": 2494920
+            },
+            "glcm": {
+                "shape": [
+                    3669,
+                    40
+                ],
+                "number_of_features": 40,
+                "memory_bytes": 587040
+            },
+            "hog": {
+                "shape": [
+                    3669,
+                    1764
+                ],
+                "number_of_features": 1764,
+                "memory_bytes": 25888464
+            },
+            "pooled_hog": {
+                "shape": [
+                    3669,
+                    36
+                ],
+                "number_of_features": 36,
+                "memory_bytes": 528336
+            },
+            "all_handcrafted": {
+                "shape": [
+                    3669,
+                    2098
+                ],
+                "number_of_features": 2098,
+                "memory_bytes": 30790248
+            }
+        }
+    }
+]

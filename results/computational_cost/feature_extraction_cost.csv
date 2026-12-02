@@ -1,0 +1,13 @@
+category,feature_set,split,number_of_images,number_of_features,preprocessing_ms_per_image,extraction_ms_per_image,concatenation_ms_per_image,total_feature_ms_per_image,feature_matrix_memory_mib,device,timing_note
+feature_extraction,handcrafted,TRAIN,2944,2098,1.33920557069043,10.03418328792063,0.0,11.37338885861106,23.5615234375,CPU,Previously measured extraction
+feature_extraction,handcrafted,VAL,736,2098,1.3542073377365065,9.853998233270628,0.0,11.208205571007134,5.890380859375,CPU,Previously measured extraction
+feature_extraction,handcrafted,TEST,3669,2098,1.130778904382112,6.666228454207845,0.0,7.797007358589957,29.363868713378906,CPU,Previously measured extraction
+feature_extraction,backbone,TRAIN,2944,768,8.202022792038802,10.043267051672876,0.0,18.245289843711678,8.625,GPU + CPU,Previously measured extraction
+feature_extraction,backbone,VAL,736,768,8.611754891124134,10.033242934894034,0.0,18.64499782601817,2.15625,GPU + CPU,Previously measured extraction
+feature_extraction,backbone,TEST,3669,768,8.745420714015962,10.054142491371744,0.0,18.799563205387706,10.7490234375,GPU + CPU,Previously measured extraction
+feature_extraction,bovw,TRAIN,2944,100,5.819855299053059,9.269545516911856,0.0,15.089400815964915,1.123046875,CPU,Previously measured extraction
+feature_extraction,bovw,VAL,736,100,5.206075407841126,13.393348097768309,0.0,18.599423505609437,0.28076171875,CPU,Previously measured extraction
+feature_extraction,bovw,TEST,3669,100,6.406822922407543,11.769690923621225,0.0,18.17651384602877,1.3996124267578125,CPU,Previously measured extraction
+feature_extraction,all,TRAIN,2944,2966,15.361083661782292,29.34699585650536,0.0027523437497818477,44.71083186203743,33.3095703125,GPU + CPU,Sum of measured method times and concatenation; not a single timed run
+feature_extraction,all,VAL,736,2966,15.172037636701766,33.280589265932974,0.00302051628987892,48.45564741892462,8.327392578125,GPU + CPU,Sum of measured method times and concatenation; not a single timed run
+feature_extraction,all,TEST,3669,2966,16.283022540805618,28.490061869200815,0.0033170891264197155,44.77640149913285,41.51250457763672,GPU + CPU,Sum of measured method times and concatenation; not a single timed run

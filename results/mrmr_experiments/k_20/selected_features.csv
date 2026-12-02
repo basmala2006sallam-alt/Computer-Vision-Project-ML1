@@ -1,0 +1,21 @@
+selection_rank,original_index,name,source_method,feature_set,computation
+1,2501,vit_b16_cls_403,backbone,backbone,Component 403 of the final ViT-B/16 CLS token embedding before the classification head.
+2,2623,vit_b16_cls_525,backbone,backbone,Component 525 of the final ViT-B/16 CLS token embedding before the classification head.
+3,2709,vit_b16_cls_611,backbone,backbone,Component 611 of the final ViT-B/16 CLS token embedding before the classification head.
+4,2367,vit_b16_cls_269,backbone,backbone,Component 269 of the final ViT-B/16 CLS token embedding before the classification head.
+5,2485,vit_b16_cls_387,backbone,backbone,Component 387 of the final ViT-B/16 CLS token embedding before the classification head.
+6,2111,vit_b16_cls_013,backbone,backbone,Component 13 of the final ViT-B/16 CLS token embedding before the classification head.
+7,2579,vit_b16_cls_481,backbone,backbone,Component 481 of the final ViT-B/16 CLS token embedding before the classification head.
+8,2618,vit_b16_cls_520,backbone,backbone,Component 520 of the final ViT-B/16 CLS token embedding before the classification head.
+9,2409,vit_b16_cls_311,backbone,backbone,Component 311 of the final ViT-B/16 CLS token embedding before the classification head.
+10,2694,vit_b16_cls_596,backbone,backbone,Component 596 of the final ViT-B/16 CLS token embedding before the classification head.
+11,2641,vit_b16_cls_543,backbone,backbone,Component 543 of the final ViT-B/16 CLS token embedding before the classification head.
+12,2645,vit_b16_cls_547,backbone,backbone,Component 547 of the final ViT-B/16 CLS token embedding before the classification head.
+13,2465,vit_b16_cls_367,backbone,backbone,Component 367 of the final ViT-B/16 CLS token embedding before the classification head.
+14,2741,vit_b16_cls_643,backbone,backbone,Component 643 of the final ViT-B/16 CLS token embedding before the classification head.
+15,2149,vit_b16_cls_051,backbone,backbone,Component 51 of the final ViT-B/16 CLS token embedding before the classification head.
+16,2781,vit_b16_cls_683,backbone,backbone,Component 683 of the final ViT-B/16 CLS token embedding before the classification head.
+17,2570,vit_b16_cls_472,backbone,backbone,Component 472 of the final ViT-B/16 CLS token embedding before the classification head.
+18,2680,vit_b16_cls_582,backbone,backbone,Component 582 of the final ViT-B/16 CLS token embedding before the classification head.
+19,2269,vit_b16_cls_171,backbone,backbone,Component 171 of the final ViT-B/16 CLS token embedding before the classification head.
+20,2494,vit_b16_cls_396,backbone,backbone,Component 396 of the final ViT-B/16 CLS token embedding before the classification head.

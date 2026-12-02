@@ -1,0 +1,15 @@
+{
+    "configuration": {
+        "size": 64,
+        "filter_type": "gaussian",
+        "contrast_type": "none",
+        "normalize": false
+    },
+    "selection_metric": "VAL accuracy",
+    "selection_method": "Sequential preprocessing selection",
+    "descriptor": "all_handcrafted",
+    "classifier": "1-NN Euclidean",
+    "number_of_features": 2098,
+    "validation_accuracy_percent": 12.228260869565217,
+    "feature_directory": "C:\\Users\\Basmala\\Desktop\\computer-vision-project\\features\\preprocessing_experiments\\size64_filter_gaussian_contrast_none_norm0"
+}

@@ -1,0 +1,65 @@
+{
+    "colour": {
+        "k": 3,
+        "metric": "cosine",
+        "number_of_features": 88,
+        "val_accuracy_percent": 13.722826086956522,
+        "val_macro_f1": 0.134492522969632
+    },
+    "lbp": {
+        "k": 5,
+        "metric": "euclidean",
+        "number_of_features": 170,
+        "val_accuracy_percent": 9.646739130434783,
+        "val_macro_f1": 0.09382885693978675
+    },
+    "glcm": {
+        "k": 5,
+        "metric": "euclidean",
+        "number_of_features": 40,
+        "val_accuracy_percent": 7.065217391304348,
+        "val_macro_f1": 0.06906305694633726
+    },
+    "hog": {
+        "k": 5,
+        "metric": "cosine",
+        "number_of_features": 1764,
+        "val_accuracy_percent": 11.956521739130435,
+        "val_macro_f1": 0.11561030953810215
+    },
+    "pooled_hog": {
+        "k": 15,
+        "metric": "euclidean",
+        "number_of_features": 36,
+        "val_accuracy_percent": 6.385869565217392,
+        "val_macro_f1": 0.06058395879668588
+    },
+    "all_handcrafted": {
+        "k": 3,
+        "metric": "cosine",
+        "number_of_features": 2098,
+        "val_accuracy_percent": 14.130434782608695,
+        "val_macro_f1": 0.13582371890859776
+    },
+    "backbone": {
+        "k": 9,
+        "metric": "cosine",
+        "number_of_features": 768,
+        "val_accuracy_percent": 91.03260869565217,
+        "val_macro_f1": 0.9086870505103792
+    },
+    "bovw": {
+        "k": 15,
+        "metric": "cosine",
+        "number_of_features": 100,
+        "val_accuracy_percent": 11.41304347826087,
+        "val_macro_f1": 0.10953541992364203
+    },
+    "all": {
+        "k": 15,
+        "metric": "cosine",
+        "number_of_features": 2966,
+        "val_accuracy_percent": 84.10326086956522,
+        "val_macro_f1": 0.8376820014832558
+    }
+}

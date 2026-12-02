@@ -1,0 +1,6 @@
+{
+    "size": 64,
+    "filter_type": "gaussian",
+    "contrast_type": "none",
+    "normalize": false
+}

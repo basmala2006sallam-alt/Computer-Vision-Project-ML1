@@ -1,0 +1,23 @@
+{
+    "experiment": "size64_filter_median_contrast_none_norm0",
+    "size": 64,
+    "filter_type": "median",
+    "contrast_type": "none",
+    "normalize": false,
+    "number_of_features": 2098,
+    "correct_predictions": 89,
+    "incorrect_predictions": 647,
+    "validation_accuracy_percent": 12.092391304347826,
+    "train_preprocessing_ms_per_image": 2.3690305712752098,
+    "val_preprocessing_ms_per_image": 2.3344285332511747,
+    "train_extraction_ms_per_image": 10.434995380404397,
+    "val_extraction_ms_per_image": 10.270456114006304,
+    "mean_preprocessing_ms_per_image": 2.3621101636704025,
+    "mean_extraction_ms_per_image": 10.402087527124777,
+    "total_feature_processing_ms_per_image": 12.76419769079518,
+    "standardization_seconds": 0.11978379997890443,
+    "prediction_total_seconds": 0.5832182999583893,
+    "prediction_ms_per_image": 0.7924161684217246,
+    "train_feature_memory_bytes": 24706048,
+    "val_feature_memory_bytes": 6176512
+}

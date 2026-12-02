@@ -1,0 +1,13 @@
+{
+    "method": "stratified_random_split",
+    "stratified_by": "class_id",
+    "random_seed": 42,
+    "train_ratio_of_trainval": 0.8,
+    "val_ratio_of_trainval": 0.2,
+    "train_size": 2944,
+    "val_size": 736,
+    "test_size": 3669,
+    "number_of_breeds": 37,
+    "official_test_unchanged": true,
+    "index_reference": "dataset_manifest.csv rows, zero-based"
+}

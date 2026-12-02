@@ -1,0 +1,110 @@
+{
+    "feature_set": "ALL",
+    "number_of_features": 2966,
+    "combination_method": "Horizontal concatenation",
+    "feature_order": [
+        "handcrafted",
+        "backbone",
+        "bovw"
+    ],
+    "feature_ranges": [
+        {
+            "method": "handcrafted",
+            "start_index": 0,
+            "end_index": 2097,
+            "number_of_features": 2098
+        },
+        {
+            "method": "backbone",
+            "start_index": 2098,
+            "end_index": 2865,
+            "number_of_features": 768
+        },
+        {
+            "method": "bovw",
+            "start_index": 2866,
+            "end_index": 2965,
+            "number_of_features": 100
+        }
+    ],
+    "method_configurations": {
+        "handcrafted": {
+            "size": 64,
+            "filter_type": "gaussian",
+            "contrast_type": "none",
+            "normalize": false
+        },
+        "backbone": {
+            "model": "ViT-B/16",
+            "weights": "IMAGENET1K_V1",
+            "weights_url": "https://download.pytorch.org/models/vit_b_16-c867db91.pth",
+            "feature_count": 768,
+            "frozen": true,
+            "classification_head_removed": true,
+            "torch_version": "2.11.0+cu128",
+            "torchvision_version": "0.26.0+cu128",
+            "preprocessing": {
+                "input": "original RGB image",
+                "resize": [
+                    224,
+                    224
+                ],
+                "interpolation": "bilinear",
+                "antialias": true,
+                "pixel_scaling": "[0, 1]",
+                "mean": [
+                    0.485,
+                    0.456,
+                    0.406
+                ],
+                "std": [
+                    0.229,
+                    0.224,
+                    0.225
+                ]
+            }
+        },
+        "bovw": {
+            "method": "Bag of Visual Words",
+            "local_descriptor": "OpenCV SIFT",
+            "descriptor_dimension": 128,
+            "opencv_version": "5.1.0",
+            "sklearn_version": "1.9.1",
+            "vocabulary_size": 100,
+            "candidate_vocabulary_sizes": [
+                100,
+                200,
+                500
+            ],
+            "vocabulary_algorithm": "MiniBatchKMeans",
+            "vocabulary_fit_split": "TRAIN",
+            "max_training_descriptors_per_image": 100,
+            "random_seed": 42,
+            "kmeans_batch_size": 4096,
+            "kmeans_max_iter": 100,
+            "kmeans_n_init": 3,
+            "kmeans_initialization": "k-means++",
+            "kmeans_max_no_improvement": 10,
+            "word_assignment": "Euclidean",
+            "histogram_normalization": "L1",
+            "empty_image_policy": "zero histogram",
+            "selection_metric": "VAL 1-NN Euclidean accuracy with TRAIN standardization",
+            "validation_accuracy_percent": 7.336956521739131,
+            "vocabulary_training_seconds": 3.696616300032474,
+            "preprocessing": {
+                "input": "Original RGB image",
+                "resize": [
+                    224,
+                    224
+                ],
+                "interpolation": "bilinear",
+                "grayscale": true,
+                "filter": "none",
+                "contrast": "none"
+            }
+        }
+    },
+    "standardization_applied": false,
+    "feature_selection_applied": false,
+    "test_classification_performed": false
+}

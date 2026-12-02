@@ -1,0 +1,40 @@
+# Original dataset
+/data/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+.cache/
+
+# Intermediate feature caches
+/features/preprocessing_experiments/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+
+# Temporary archives
+*.zip
+
+# Environment secrets
+.env
+/features/colour_baseline/
+/features/handcrafted_baseline/

@@ -1,0 +1,20 @@
+[
+    {
+        "method": "handcrafted",
+        "start_index": 0,
+        "end_index": 2097,
+        "number_of_features": 2098
+    },
+    {
+        "method": "backbone",
+        "start_index": 2098,
+        "end_index": 2865,
+        "number_of_features": 768
+    },
+    {
+        "method": "bovw",
+        "start_index": 2866,
+        "end_index": 2965,
+        "number_of_features": 100
+    }
+]

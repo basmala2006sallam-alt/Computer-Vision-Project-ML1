@@ -1,0 +1,2402 @@
+[
+    {
+        "index": 0,
+        "name": "bovw_word_000",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 0; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 1,
+        "name": "bovw_word_001",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 1; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 2,
+        "name": "bovw_word_002",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 2; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 3,
+        "name": "bovw_word_003",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 3; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 4,
+        "name": "bovw_word_004",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 4; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 5,
+        "name": "bovw_word_005",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 5; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 6,
+        "name": "bovw_word_006",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 6; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 7,
+        "name": "bovw_word_007",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 7; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 8,
+        "name": "bovw_word_008",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 8; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 9,
+        "name": "bovw_word_009",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 9; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 10,
+        "name": "bovw_word_010",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 10; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 11,
+        "name": "bovw_word_011",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 11; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 12,
+        "name": "bovw_word_012",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 12; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 13,
+        "name": "bovw_word_013",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 13; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 14,
+        "name": "bovw_word_014",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 14; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 15,
+        "name": "bovw_word_015",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 15; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 16,
+        "name": "bovw_word_016",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 16; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 17,
+        "name": "bovw_word_017",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 17; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 18,
+        "name": "bovw_word_018",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 18; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 19,
+        "name": "bovw_word_019",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 19; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 20,
+        "name": "bovw_word_020",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 20; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 21,
+        "name": "bovw_word_021",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 21; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 22,
+        "name": "bovw_word_022",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 22; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 23,
+        "name": "bovw_word_023",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 23; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 24,
+        "name": "bovw_word_024",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 24; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 25,
+        "name": "bovw_word_025",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 25; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 26,
+        "name": "bovw_word_026",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 26; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 27,
+        "name": "bovw_word_027",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 27; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 28,
+        "name": "bovw_word_028",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 28; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 29,
+        "name": "bovw_word_029",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 29; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 30,
+        "name": "bovw_word_030",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 30; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 31,
+        "name": "bovw_word_031",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 31; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 32,
+        "name": "bovw_word_032",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 32; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 33,
+        "name": "bovw_word_033",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 33; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 34,
+        "name": "bovw_word_034",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 34; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 35,
+        "name": "bovw_word_035",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 35; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 36,
+        "name": "bovw_word_036",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 36; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 37,
+        "name": "bovw_word_037",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 37; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 38,
+        "name": "bovw_word_038",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 38; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 39,
+        "name": "bovw_word_039",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 39; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 40,
+        "name": "bovw_word_040",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 40; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 41,
+        "name": "bovw_word_041",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 41; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 42,
+        "name": "bovw_word_042",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 42; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 43,
+        "name": "bovw_word_043",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 43; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 44,
+        "name": "bovw_word_044",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 44; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 45,
+        "name": "bovw_word_045",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 45; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 46,
+        "name": "bovw_word_046",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 46; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 47,
+        "name": "bovw_word_047",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 47; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 48,
+        "name": "bovw_word_048",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 48; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 49,
+        "name": "bovw_word_049",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 49; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 50,
+        "name": "bovw_word_050",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 50; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 51,
+        "name": "bovw_word_051",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 51; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 52,
+        "name": "bovw_word_052",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 52; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 53,
+        "name": "bovw_word_053",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 53; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 54,
+        "name": "bovw_word_054",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 54; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 55,
+        "name": "bovw_word_055",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 55; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 56,
+        "name": "bovw_word_056",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 56; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 57,
+        "name": "bovw_word_057",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 57; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 58,
+        "name": "bovw_word_058",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 58; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 59,
+        "name": "bovw_word_059",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 59; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 60,
+        "name": "bovw_word_060",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 60; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 61,
+        "name": "bovw_word_061",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 61; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 62,
+        "name": "bovw_word_062",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 62; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 63,
+        "name": "bovw_word_063",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 63; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 64,
+        "name": "bovw_word_064",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 64; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 65,
+        "name": "bovw_word_065",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 65; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 66,
+        "name": "bovw_word_066",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 66; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 67,
+        "name": "bovw_word_067",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 67; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 68,
+        "name": "bovw_word_068",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 68; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 69,
+        "name": "bovw_word_069",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 69; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 70,
+        "name": "bovw_word_070",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 70; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 71,
+        "name": "bovw_word_071",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 71; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 72,
+        "name": "bovw_word_072",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 72; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 73,
+        "name": "bovw_word_073",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 73; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 74,
+        "name": "bovw_word_074",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 74; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 75,
+        "name": "bovw_word_075",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 75; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 76,
+        "name": "bovw_word_076",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 76; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 77,
+        "name": "bovw_word_077",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 77; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 78,
+        "name": "bovw_word_078",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 78; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 79,
+        "name": "bovw_word_079",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 79; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 80,
+        "name": "bovw_word_080",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 80; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 81,
+        "name": "bovw_word_081",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 81; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 82,
+        "name": "bovw_word_082",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 82; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 83,
+        "name": "bovw_word_083",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 83; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 84,
+        "name": "bovw_word_084",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 84; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 85,
+        "name": "bovw_word_085",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 85; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 86,
+        "name": "bovw_word_086",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 86; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 87,
+        "name": "bovw_word_087",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 87; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 88,
+        "name": "bovw_word_088",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 88; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 89,
+        "name": "bovw_word_089",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 89; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 90,
+        "name": "bovw_word_090",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 90; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 91,
+        "name": "bovw_word_091",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 91; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 92,
+        "name": "bovw_word_092",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 92; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 93,
+        "name": "bovw_word_093",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 93; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 94,
+        "name": "bovw_word_094",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 94; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 95,
+        "name": "bovw_word_095",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 95; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 96,
+        "name": "bovw_word_096",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 96; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 97,
+        "name": "bovw_word_097",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 97; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 98,
+        "name": "bovw_word_098",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 98; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    },
+    {
+        "index": 99,
+        "name": "bovw_word_099",
+        "method": "Method 3 - Bag of Visual Words",
+        "feature_set": "bovw",
+        "computation": "Relative frequency of visual word 99; SIFT descriptors assigned to the nearest TRAIN-fitted centroid using Euclidean distance; L1-normalized histogram. Images without keypoints use a zero vector.",
+        "preprocessing": {
+            "input": "Original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "grayscale": true,
+            "filter": "none",
+            "contrast": "none"
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "vocabulary_size": 100,
+        "vocabulary_file": "vocabulary.npy"
+    }
+]

@@ -1,0 +1,19 @@
+{
+    "selected_feature_count": 50,
+    "original_feature_count": 2966,
+    "feature_reduction_percent": 98.3142279163857,
+    "classifier_k": 15,
+    "metric": "cosine",
+    "val_accuracy_percent": 87.22826086956522,
+    "val_macro_f1": 0.8623464255082468,
+    "correct_predictions": 642,
+    "selection_seconds": 28.77296909998404,
+    "standardization_seconds": 0.0024436000385321677,
+    "val_prediction_total_seconds": 0.13425220001954585,
+    "val_prediction_ms_per_image": 0.18240788046133946,
+    "train_feature_memory_bytes": 588800,
+    "val_feature_memory_bytes": 147200,
+    "handcrafted_features": 0,
+    "backbone_features": 50,
+    "bovw_features": 0
+}

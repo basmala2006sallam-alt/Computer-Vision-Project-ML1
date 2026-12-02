@@ -1,0 +1,155 @@
+[
+    {
+        "split": "TRAIN",
+        "number_of_images": 2944,
+        "number_of_features": 2966,
+        "methods": {
+            "handcrafted": {
+                "shape": [
+                    2944,
+                    2098
+                ],
+                "number_of_features": 2098,
+                "memory_bytes": 24706048
+            },
+            "backbone": {
+                "shape": [
+                    2944,
+                    768
+                ],
+                "number_of_features": 768,
+                "memory_bytes": 9043968
+            },
+            "bovw": {
+                "shape": [
+                    2944,
+                    100
+                ],
+                "number_of_features": 100,
+                "memory_bytes": 1177600
+            }
+        },
+        "method_timings": {
+            "handcrafted": {
+                "preprocessing_ms_per_image": 1.33920557069043,
+                "extraction_ms_per_image": 10.03418328792063
+            },
+            "backbone": {
+                "preprocessing_ms_per_image": 8.202022792038802,
+                "extraction_ms_per_image": 10.043267051672876
+            },
+            "bovw": {
+                "preprocessing_ms_per_image": 5.819855299053059,
+                "extraction_ms_per_image": 9.269545516911856
+            }
+        },
+        "summed_preprocessing_ms_per_image": 15.361083661782292,
+        "summed_extraction_ms_per_image": 29.34699585650536,
+        "concatenation_total_seconds": 0.00810289999935776,
+        "concatenation_ms_per_image": 0.0027523437497818477,
+        "combined_matrix_bytes": 34927616,
+        "timing_note": "Extraction and preprocessing times are summed from the previously measured methods, not measured as a single end-to-end run."
+    },
+    {
+        "split": "VAL",
+        "number_of_images": 736,
+        "number_of_features": 2966,
+        "methods": {
+            "handcrafted": {
+                "shape": [
+                    736,
+                    2098
+                ],
+                "number_of_features": 2098,
+                "memory_bytes": 6176512
+            },
+            "backbone": {
+                "shape": [
+                    736,
+                    768
+                ],
+                "number_of_features": 768,
+                "memory_bytes": 2260992
+            },
+            "bovw": {
+                "shape": [
+                    736,
+                    100
+                ],
+                "number_of_features": 100,
+                "memory_bytes": 294400
+            }
+        },
+        "method_timings": {
+            "handcrafted": {
+                "preprocessing_ms_per_image": 1.3542073377365065,
+                "extraction_ms_per_image": 9.853998233270628
+            },
+            "backbone": {
+                "preprocessing_ms_per_image": 8.611754891124134,
+                "extraction_ms_per_image": 10.033242934894034
+            },
+            "bovw": {
+                "preprocessing_ms_per_image": 5.206075407841126,
+                "extraction_ms_per_image": 13.393348097768309
+            }
+        },
+        "summed_preprocessing_ms_per_image": 15.172037636701766,
+        "summed_extraction_ms_per_image": 33.280589265932974,
+        "concatenation_total_seconds": 0.002223099989350885,
+        "concatenation_ms_per_image": 0.00302051628987892,
+        "combined_matrix_bytes": 8731904,
+        "timing_note": "Extraction and preprocessing times are summed from the previously measured methods, not measured as a single end-to-end run."
+    },
+    {
+        "split": "TEST",
+        "number_of_images": 3669,
+        "number_of_features": 2966,
+        "methods": {
+            "handcrafted": {
+                "shape": [
+                    3669,
+                    2098
+                ],
+                "number_of_features": 2098,
+                "memory_bytes": 30790248
+            },
+            "backbone": {
+                "shape": [
+                    3669,
+                    768
+                ],
+                "number_of_features": 768,
+                "memory_bytes": 11271168
+            },
+            "bovw": {
+                "shape": [
+                    3669,
+                    100
+                ],
+                "number_of_features": 100,
+                "memory_bytes": 1467600
+            }
+        },
+        "method_timings": {
+            "handcrafted": {
+                "preprocessing_ms_per_image": 1.130778904382112,
+                "extraction_ms_per_image": 6.666228454207845
+            },
+            "backbone": {
+                "preprocessing_ms_per_image": 8.745420714015962,
+                "extraction_ms_per_image": 10.054142491371744
+            },
+            "bovw": {
+                "preprocessing_ms_per_image": 6.406822922407543,
+                "extraction_ms_per_image": 11.769690923621225
+            }
+        },
+        "summed_preprocessing_ms_per_image": 16.283022540805618,
+        "summed_extraction_ms_per_image": 28.490061869200815,
+        "concatenation_total_seconds": 0.012170400004833937,
+        "concatenation_ms_per_image": 0.0033170891264197155,
+        "combined_matrix_bytes": 43529016,
+        "timing_note": "Extraction and preprocessing times are summed from the previously measured methods, not measured as a single end-to-end run."
+    }
+]

@@ -1,0 +1,41 @@
+[
+    {
+        "split": "TRAIN",
+        "number_of_images": 2944,
+        "number_of_features": 768,
+        "device": "cuda",
+        "batch_size": 8,
+        "preprocessing_total_seconds": 24.14675509976223,
+        "extraction_total_seconds": 29.56737820012495,
+        "total_wall_seconds": 53.85096169996541,
+        "preprocessing_ms_per_image": 8.202022792038802,
+        "extraction_ms_per_image": 10.043267051672876,
+        "feature_matrix_bytes": 9043968
+    },
+    {
+        "split": "VAL",
+        "number_of_images": 736,
+        "number_of_features": 768,
+        "device": "cuda",
+        "batch_size": 8,
+        "preprocessing_total_seconds": 6.3382515998673625,
+        "extraction_total_seconds": 7.384466800082009,
+        "total_wall_seconds": 13.757520200044382,
+        "preprocessing_ms_per_image": 8.611754891124134,
+        "extraction_ms_per_image": 10.033242934894034,
+        "feature_matrix_bytes": 2260992
+    },
+    {
+        "split": "TEST",
+        "number_of_images": 3669,
+        "number_of_features": 768,
+        "device": "cuda",
+        "batch_size": 8,
+        "preprocessing_total_seconds": 32.086948599724565,
+        "extraction_total_seconds": 36.88864880084293,
+        "total_wall_seconds": 69.14291130000493,
+        "preprocessing_ms_per_image": 8.745420714015962,
+        "extraction_ms_per_image": 10.054142491371744,
+        "feature_matrix_bytes": 11271168
+    }
+]

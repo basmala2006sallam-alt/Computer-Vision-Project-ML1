@@ -1,0 +1,1852 @@
+[
+    {
+        "index": 0,
+        "name": "vit_b16_cls_403",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 403 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 403,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2501
+    },
+    {
+        "index": 1,
+        "name": "vit_b16_cls_525",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 525 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 525,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2623
+    },
+    {
+        "index": 2,
+        "name": "vit_b16_cls_611",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 611 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 611,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2709
+    },
+    {
+        "index": 3,
+        "name": "vit_b16_cls_269",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 269 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 269,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2367
+    },
+    {
+        "index": 4,
+        "name": "vit_b16_cls_387",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 387 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 387,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2485
+    },
+    {
+        "index": 5,
+        "name": "vit_b16_cls_013",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 13 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 13,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2111
+    },
+    {
+        "index": 6,
+        "name": "vit_b16_cls_481",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 481 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 481,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2579
+    },
+    {
+        "index": 7,
+        "name": "vit_b16_cls_520",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 520 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 520,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2618
+    },
+    {
+        "index": 8,
+        "name": "vit_b16_cls_311",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 311 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 311,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2409
+    },
+    {
+        "index": 9,
+        "name": "vit_b16_cls_596",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 596 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 596,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2694
+    },
+    {
+        "index": 10,
+        "name": "vit_b16_cls_543",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 543 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 543,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2641
+    },
+    {
+        "index": 11,
+        "name": "vit_b16_cls_547",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 547 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 547,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2645
+    },
+    {
+        "index": 12,
+        "name": "vit_b16_cls_367",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 367 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 367,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2465
+    },
+    {
+        "index": 13,
+        "name": "vit_b16_cls_643",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 643 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 643,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2741
+    },
+    {
+        "index": 14,
+        "name": "vit_b16_cls_051",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 51 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 51,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2149
+    },
+    {
+        "index": 15,
+        "name": "vit_b16_cls_683",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 683 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 683,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2781
+    },
+    {
+        "index": 16,
+        "name": "vit_b16_cls_472",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 472 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 472,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2570
+    },
+    {
+        "index": 17,
+        "name": "vit_b16_cls_582",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 582 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 582,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2680
+    },
+    {
+        "index": 18,
+        "name": "vit_b16_cls_171",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 171 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 171,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2269
+    },
+    {
+        "index": 19,
+        "name": "vit_b16_cls_396",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 396 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 396,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2494
+    },
+    {
+        "index": 20,
+        "name": "vit_b16_cls_663",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 663 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 663,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2761
+    },
+    {
+        "index": 21,
+        "name": "vit_b16_cls_177",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 177 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 177,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2275
+    },
+    {
+        "index": 22,
+        "name": "vit_b16_cls_092",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 92 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 92,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2190
+    },
+    {
+        "index": 23,
+        "name": "vit_b16_cls_555",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 555 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 555,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2653
+    },
+    {
+        "index": 24,
+        "name": "vit_b16_cls_232",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 232 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 232,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2330
+    },
+    {
+        "index": 25,
+        "name": "vit_b16_cls_291",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 291 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 291,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2389
+    },
+    {
+        "index": 26,
+        "name": "vit_b16_cls_696",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 696 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 696,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2794
+    },
+    {
+        "index": 27,
+        "name": "vit_b16_cls_332",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 332 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 332,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2430
+    },
+    {
+        "index": 28,
+        "name": "vit_b16_cls_759",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 759 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 759,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2857
+    },
+    {
+        "index": 29,
+        "name": "vit_b16_cls_566",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 566 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 566,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2664
+    },
+    {
+        "index": 30,
+        "name": "vit_b16_cls_233",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 233 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 233,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2331
+    },
+    {
+        "index": 31,
+        "name": "vit_b16_cls_201",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 201 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 201,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2299
+    },
+    {
+        "index": 32,
+        "name": "vit_b16_cls_581",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 581 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 581,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2679
+    },
+    {
+        "index": 33,
+        "name": "vit_b16_cls_266",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 266 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 266,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2364
+    },
+    {
+        "index": 34,
+        "name": "vit_b16_cls_764",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 764 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 764,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2862
+    },
+    {
+        "index": 35,
+        "name": "vit_b16_cls_006",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 6 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 6,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2104
+    },
+    {
+        "index": 36,
+        "name": "vit_b16_cls_409",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 409 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 409,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2507
+    },
+    {
+        "index": 37,
+        "name": "vit_b16_cls_640",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 640 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 640,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2738
+    },
+    {
+        "index": 38,
+        "name": "vit_b16_cls_184",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 184 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 184,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2282
+    },
+    {
+        "index": 39,
+        "name": "vit_b16_cls_099",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 99 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 99,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2197
+    },
+    {
+        "index": 40,
+        "name": "vit_b16_cls_680",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 680 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 680,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2778
+    },
+    {
+        "index": 41,
+        "name": "vit_b16_cls_313",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 313 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 313,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2411
+    },
+    {
+        "index": 42,
+        "name": "vit_b16_cls_024",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 24 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 24,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2122
+    },
+    {
+        "index": 43,
+        "name": "vit_b16_cls_713",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 713 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 713,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2811
+    },
+    {
+        "index": 44,
+        "name": "vit_b16_cls_459",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 459 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 459,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2557
+    },
+    {
+        "index": 45,
+        "name": "vit_b16_cls_203",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 203 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 203,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2301
+    },
+    {
+        "index": 46,
+        "name": "vit_b16_cls_115",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 115 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 115,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2213
+    },
+    {
+        "index": 47,
+        "name": "vit_b16_cls_414",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 414 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 414,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2512
+    },
+    {
+        "index": 48,
+        "name": "vit_b16_cls_338",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 338 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 338,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2436
+    },
+    {
+        "index": 49,
+        "name": "vit_b16_cls_483",
+        "method": "Method 2 - Transformer Backbone",
+        "feature_set": "backbone",
+        "computation": "Component 483 of the final ViT-B/16 CLS token embedding before the classification head.",
+        "model": "ViT-B/16",
+        "weights": "IMAGENET1K_V1",
+        "preprocessing": {
+            "input": "original RGB image",
+            "resize": [
+                224,
+                224
+            ],
+            "interpolation": "bilinear",
+            "antialias": true,
+            "pixel_scaling": "[0, 1]",
+            "mean": [
+                0.485,
+                0.456,
+                0.406
+            ],
+            "std": [
+                0.229,
+                0.224,
+                0.225
+            ]
+        },
+        "resolution": [
+            224,
+            224
+        ],
+        "method_local_index": 483,
+        "source_method": "backbone",
+        "source_dictionary": "features/backbone_final/feature_dictionary.json",
+        "original_all_index": 2581
+    }
+]

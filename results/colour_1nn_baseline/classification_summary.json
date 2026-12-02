@@ -1,0 +1,24 @@
+{
+    "feature_family": "Colour",
+    "number_of_features": 88,
+    "classifier": "1-NN from scratch",
+    "distance": "Euclidean",
+    "standardization": "TRAIN statistics only",
+    "preprocessing": {
+        "resolution": [
+            128,
+            128
+        ],
+        "filter": "none",
+        "contrast": "none",
+        "intensity_normalization": false
+    },
+    "train_images": 2944,
+    "val_images": 736,
+    "correct_predictions": 97,
+    "incorrect_predictions": 639,
+    "validation_accuracy": 0.13179347826086957,
+    "validation_accuracy_percent": 13.179347826086957,
+    "prediction_total_seconds": 1.3043763000168838,
+    "prediction_ms_per_image": 1.7722504076316354
+}

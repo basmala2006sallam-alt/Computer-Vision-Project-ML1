@@ -1,0 +1,25 @@
+{
+    "selection_metric": "VAL accuracy",
+    "best_feature_set": {
+        "name": "backbone",
+        "features": 768,
+        "k": 9,
+        "metric": "cosine",
+        "val_accuracy_percent": 91.03260869565217,
+        "test_accuracy_percent": 89.69746524938675,
+        "test_macro_f1": 0.8947441696605178
+    },
+    "best_mrmr": {
+        "selected_features": 100,
+        "k": 15,
+        "metric": "cosine",
+        "val_accuracy_percent": 88.58695652173914,
+        "test_accuracy_percent": 87.6805669119651,
+        "test_macro_f1": 0.8728028970021672
+    },
+    "test_1nn_experiments": 9,
+    "test_knn_experiments": 9,
+    "test_mrmr_experiments": 3,
+    "test_used_for_tuning": false,
+    "test_classification_performed": true
+}
