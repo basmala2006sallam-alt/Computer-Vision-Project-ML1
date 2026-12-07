@@ -82,12 +82,12 @@ def load_feature_dictionary():
         FEATURE_DIR / "feature_dictionary.json"
     )
 
-    assert len(dictionary) == 2966
+    assert len(dictionary) == np.load(FEATURE_DIR / "X_train.npy", mmap_mode="r").shape[1]
 
     assert [
         entry["index"]
         for entry in dictionary
-    ] == list(range(2966))
+    ] == list(range(len(dictionary)))
 
     names = [
         entry["name"]
@@ -778,9 +778,9 @@ def main():
         "all", "val"
     )
 
-    assert X_train.shape == (2944, 2966)
+    assert X_train.shape[0] == 2944
 
-    assert X_val.shape == (736, 2966)
+    assert X_val.shape == (736, X_train.shape[1])
 
     dictionary, feature_names = (
         load_feature_dictionary()

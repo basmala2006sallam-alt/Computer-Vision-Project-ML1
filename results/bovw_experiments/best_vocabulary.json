@@ -1,12 +1,12 @@
 {
     "vocabulary_size": 100,
     "number_of_features": 100,
-    "training_descriptors": 292046,
-    "correct_predictions": 54,
-    "validation_accuracy_percent": 7.336956521739131,
-    "vocabulary_training_seconds": 3.696616300032474,
-    "train_encoding_seconds": 0.6371891000308096,
-    "val_encoding_seconds": 0.15941469999961555,
-    "prediction_total_seconds": 0.014731100003700703,
-    "prediction_ms_per_image": 0.02001508152676726
+    "training_descriptors": 58880,
+    "correct_predictions": 51,
+    "validation_accuracy_percent": 6.929347826086957,
+    "vocabulary_training_seconds": 4.688806599995587,
+    "train_encoding_seconds": 0.598483199995826,
+    "val_encoding_seconds": 0.1521572999918135,
+    "prediction_total_seconds": 0.014670000004116446,
+    "prediction_ms_per_image": 0.0199320652229843
 }

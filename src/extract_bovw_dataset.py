@@ -1102,7 +1102,7 @@ def main():
             list(VOCABULARY_SIZES),
 
         "vocabulary_algorithm":
-            "MiniBatchKMeans",
+            "KMeans",
 
         "vocabulary_fit_split": "TRAIN",
 
@@ -1111,15 +1111,15 @@ def main():
 
         "random_seed": RANDOM_SEED,
 
-        "kmeans_batch_size": 4096,
+        "kmeans_algorithm": "lloyd",
 
         "kmeans_max_iter": 100,
 
-        "kmeans_n_init": 3,
+        "kmeans_n_init": 1,
 
         "kmeans_initialization": "k-means++",
 
-        "kmeans_max_no_improvement": 10,
+        "kmeans_tol": 1e-4,
 
         "word_assignment": "Euclidean",
 

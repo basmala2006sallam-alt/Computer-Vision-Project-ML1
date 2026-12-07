@@ -11,6 +11,8 @@ __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
+.coverage
+htmlcov/
 
 # Jupyter temporary files
 .ipynb_checkpoints/
@@ -36,5 +38,9 @@ Thumbs.db
 
 # Environment secrets
 .env
+.env.*
+!.env.example
+
+# Local feature caches used by preprocessing diagnostics
 /features/colour_baseline/
 /features/handcrafted_baseline/

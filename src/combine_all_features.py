@@ -35,7 +35,7 @@ METHODS = {
     "bovw": {
         "folder": FEATURES_DIR / "bovw_final",
         "suffix": "",
-        "feature_count": 100
+        "feature_count": int(np.load(FEATURES_DIR / "bovw_final" / "X_train.npy", mmap_mode="r").shape[1])
     }
 }
 
@@ -519,7 +519,7 @@ def main():
 
     print("Backbone features: 768")
 
-    print("BoVW features: 100")
+    print("BoVW features:", METHODS["bovw"]["feature_count"])
 
     print("Total features:", TOTAL_FEATURES)
 

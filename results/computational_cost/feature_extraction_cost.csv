@@ -5,9 +5,9 @@ feature_extraction,handcrafted,TEST,3669,2098,1.130778904382112,6.66622845420784
 feature_extraction,backbone,TRAIN,2944,768,8.202022792038802,10.043267051672876,0.0,18.245289843711678,8.625,GPU + CPU,Previously measured extraction
 feature_extraction,backbone,VAL,736,768,8.611754891124134,10.033242934894034,0.0,18.64499782601817,2.15625,GPU + CPU,Previously measured extraction
 feature_extraction,backbone,TEST,3669,768,8.745420714015962,10.054142491371744,0.0,18.799563205387706,10.7490234375,GPU + CPU,Previously measured extraction
-feature_extraction,bovw,TRAIN,2944,100,5.819855299053059,9.269545516911856,0.0,15.089400815964915,1.123046875,CPU,Previously measured extraction
-feature_extraction,bovw,VAL,736,100,5.206075407841126,13.393348097768309,0.0,18.599423505609437,0.28076171875,CPU,Previously measured extraction
-feature_extraction,bovw,TEST,3669,100,6.406822922407543,11.769690923621225,0.0,18.17651384602877,1.3996124267578125,CPU,Previously measured extraction
-feature_extraction,all,TRAIN,2944,2966,15.361083661782292,29.34699585650536,0.0027523437497818477,44.71083186203743,33.3095703125,GPU + CPU,Sum of measured method times and concatenation; not a single timed run
-feature_extraction,all,VAL,736,2966,15.172037636701766,33.280589265932974,0.00302051628987892,48.45564741892462,8.327392578125,GPU + CPU,Sum of measured method times and concatenation; not a single timed run
-feature_extraction,all,TEST,3669,2966,16.283022540805618,28.490061869200815,0.0033170891264197155,44.77640149913285,41.51250457763672,GPU + CPU,Sum of measured method times and concatenation; not a single timed run
+feature_extraction,bovw,TRAIN,2944,100,6.159761854539046,8.714960292234972,0.0,14.874722146774019,1.123046875,CPU,Previously measured extraction
+feature_extraction,bovw,VAL,736,100,5.617402581700172,13.216075815208846,0.0,18.83347839690902,0.28076171875,CPU,Previously measured extraction
+feature_extraction,bovw,TEST,3669,100,6.120163941013803,9.208620032694107,0.0,15.32878397370791,1.3996124267578125,CPU,Previously measured extraction
+feature_extraction,all,TRAIN,2944,2966,15.700990217268277,28.792410631828474,0.0041137567944568455,44.49751460589121,33.3095703125,GPU + CPU,Sum of measured method times and concatenation; not a single timed run
+feature_extraction,all,VAL,736,2966,15.583364810560813,33.10331698337351,0.0034625000096085664,48.69014429394394,8.327392578125,GPU + CPU,Sum of measured method times and concatenation; not a single timed run
+feature_extraction,all,TEST,3669,2966,15.996363559411876,25.928990978273696,0.004311065683980277,41.92966560336955,41.51250457763672,GPU + CPU,Sum of measured method times and concatenation; not a single timed run

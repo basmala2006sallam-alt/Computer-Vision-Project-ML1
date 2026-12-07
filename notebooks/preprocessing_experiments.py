@@ -890,11 +890,11 @@ def main():
         "validation_accuracy_percent":
             best_result["validation_accuracy_percent"],
 
-        "feature_directory": str(
+        "feature_directory": (
             BASELINE_DIR
             if best == BASELINE
             else FEATURES_DIR / best_name
-        )
+        ).relative_to(ROOT).as_posix()
     }
 
     with open(

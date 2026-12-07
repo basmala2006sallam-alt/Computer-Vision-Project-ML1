@@ -1,0 +1,2 @@
+# Keep report PDFs byte-identical across Git checkouts.
+/report/*.pdf binary

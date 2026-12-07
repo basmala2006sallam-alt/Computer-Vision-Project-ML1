@@ -1031,7 +1031,7 @@ def save_mrmr_comparison_figure(
 # 12. MAIN
 # ==================================================
 
-def main():
+def main(reuse_unchanged=False):
 
     RESULTS_DIR.mkdir(
         parents=True,
@@ -1042,7 +1042,7 @@ def main():
         RESULTS_DIR / "final_summary.json"
     )
 
-    if completion_file.exists():
+    if completion_file.exists() and not reuse_unchanged:
 
         print("Final TEST evaluation already completed.")
 
@@ -1097,6 +1097,10 @@ def main():
     # ------------------------------------------
 
     feature_results = []
+    if reuse_unchanged:
+        old_final = pd.read_csv(RESULTS_DIR / "table_1_2_feature_sets_final.csv")
+        assert len(old_final) == 9
+        completion_file.unlink(missing_ok=True)
 
     for feature_set in FEATURE_SETS:
 
@@ -1107,11 +1111,13 @@ def main():
             ].iloc[0].to_dict()
         )
 
-        result = evaluate_feature_set(
-            feature_set,
-            best_settings[feature_set],
-            validation_record
-        )
+        if reuse_unchanged and feature_set not in ("bovw", "all"):
+            result = old_final.loc[old_final["feature_set"] == feature_set].iloc[0].to_dict()
+            assert int(result["best_k"]) == int(best_settings[feature_set]["k"])
+            assert result["best_metric"] == best_settings[feature_set]["metric"]
+            print("Reusing unchanged TEST results:", feature_set)
+        else:
+            result = evaluate_feature_set(feature_set, best_settings[feature_set], validation_record)
 
         feature_results.append(result)
 
@@ -1329,6 +1335,9 @@ def main():
         "test_mrmr_experiments": 3,
 
         "test_used_for_tuning": False,
+
+        "revision_reused_unchanged_test_results": reuse_unchanged,
+        "prior_test_results_existed_before_method_revision": reuse_unchanged,
 
         "test_classification_performed": True
     }

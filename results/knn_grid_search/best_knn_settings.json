@@ -52,14 +52,14 @@
         "k": 15,
         "metric": "cosine",
         "number_of_features": 100,
-        "val_accuracy_percent": 11.41304347826087,
-        "val_macro_f1": 0.10953541992364203
+        "val_accuracy_percent": 10.597826086956522,
+        "val_macro_f1": 0.1038227952521548
     },
     "all": {
         "k": 15,
         "metric": "cosine",
         "number_of_features": 2966,
-        "val_accuracy_percent": 84.10326086956522,
-        "val_macro_f1": 0.8376820014832558
+        "val_accuracy_percent": 84.375,
+        "val_macro_f1": 0.8409599772764272
     }
 }
