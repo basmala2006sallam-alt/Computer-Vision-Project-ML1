@@ -21,5 +21,7 @@
     "test_knn_experiments": 9,
     "test_mrmr_experiments": 3,
     "test_used_for_tuning": false,
+    "revision_reused_unchanged_test_results": true,
+    "prior_test_results_existed_before_method_revision": true,
     "test_classification_performed": true
 }

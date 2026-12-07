@@ -84,13 +84,13 @@ FEATURE_SETS = {
     "bovw": (
         "bovw_final",
         "",
-        100
+        int(np.load(FEATURES_DIR / "bovw_final" / "X_train.npy", mmap_mode="r").shape[1])
     ),
 
     "all": (
         "all_final",
         "",
-        2966
+        int(np.load(FEATURES_DIR / "all_final" / "X_train.npy", mmap_mode="r").shape[1])
     )
 }
 
@@ -711,7 +711,7 @@ def save_comparison_figure(table):
 # 8. MAIN
 # ==================================================
 
-def main():
+def main(reuse_unchanged=False):
 
     RESULTS_DIR.mkdir(
         parents=True,
@@ -738,13 +738,22 @@ def main():
 
     best_settings = {}
 
+    if reuse_unchanged:
+        old_grid = pd.read_csv(RESULTS_DIR / "table_1_3_knn_grid_val.csv")
+        old_summary = pd.read_csv(RESULTS_DIR / "table_1_2_feature_sets_val.csv")
+        assert len(old_grid) == 72 and len(old_summary) == 9
+
     for feature_set in FEATURE_SETS:
 
-        grid, summary, best = (
-            evaluate_feature_set(
-                feature_set
-            )
-        )
+        if reuse_unchanged and feature_set not in ("bovw", "all"):
+            rows = old_grid[old_grid["feature_set"] == feature_set]
+            assert len(rows) == 8
+            grid = rows.to_dict("records")
+            summary = old_summary.loc[old_summary["feature_set"] == feature_set].iloc[0].to_dict()
+            best = rows.loc[rows["selected"]].iloc[0].to_dict()
+            print("Reusing unchanged VAL results:", feature_set)
+        else:
+            grid, summary, best = evaluate_feature_set(feature_set)
 
         all_grid_results.extend(grid)
 

@@ -11,5 +11,5 @@
     "classifier": "1-NN Euclidean",
     "number_of_features": 2098,
     "validation_accuracy_percent": 12.228260869565217,
-    "feature_directory": "C:\\Users\\Basmala\\Desktop\\computer-vision-project\\features\\preprocessing_experiments\\size64_filter_gaussian_contrast_none_norm0"
+    "feature_directory": "features/preprocessing_experiments/size64_filter_gaussian_contrast_none_norm0"
 }

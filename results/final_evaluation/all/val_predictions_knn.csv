@@ -6,9 +6,9 @@ Abyssinian_119.jpg,1,Abyssinian,10,British_Shorthair,False
 Abyssinian_11.jpg,1,Abyssinian,8,Bombay,False
 Abyssinian_121.jpg,1,Abyssinian,21,Maine_Coon,False
 Abyssinian_127.jpg,1,Abyssinian,1,Abyssinian,True
-Abyssinian_134.jpg,1,Abyssinian,21,Maine_Coon,False
+Abyssinian_134.jpg,1,Abyssinian,1,Abyssinian,True
 american_bulldog_104.jpg,2,american_bulldog,2,american_bulldog,True
-american_bulldog_106.jpg,2,american_bulldog,35,staffordshire_bull_terrier,False
+american_bulldog_106.jpg,2,american_bulldog,2,american_bulldog,True
 american_bulldog_107.jpg,2,american_bulldog,9,boxer,False
 american_bulldog_110.jpg,2,american_bulldog,2,american_bulldog,True
 american_bulldog_120.jpg,2,american_bulldog,2,american_bulldog,True
@@ -24,7 +24,7 @@ american_pit_bull_terrier_100.jpg,3,american_pit_bull_terrier,35,staffordshire_b
 american_pit_bull_terrier_101.jpg,3,american_pit_bull_terrier,35,staffordshire_bull_terrier,False
 american_pit_bull_terrier_115.jpg,3,american_pit_bull_terrier,35,staffordshire_bull_terrier,False
 american_pit_bull_terrier_117.jpg,3,american_pit_bull_terrier,35,staffordshire_bull_terrier,False
-american_pit_bull_terrier_121.jpg,3,american_pit_bull_terrier,22,miniature_pinscher,False
+american_pit_bull_terrier_121.jpg,3,american_pit_bull_terrier,3,american_pit_bull_terrier,True
 american_pit_bull_terrier_129.jpg,3,american_pit_bull_terrier,3,american_pit_bull_terrier,True
 american_pit_bull_terrier_134.jpg,3,american_pit_bull_terrier,3,american_pit_bull_terrier,True
 american_pit_bull_terrier_13.jpg,3,american_pit_bull_terrier,3,american_pit_bull_terrier,True
@@ -66,7 +66,7 @@ Birman_117.jpg,7,Birman,7,Birman,True
 Birman_128.jpg,7,Birman,7,Birman,True
 Birman_132.jpg,7,Birman,7,Birman,True
 Birman_135.jpg,7,Birman,7,Birman,True
-Birman_140.jpg,7,Birman,27,Ragdoll,False
+Birman_140.jpg,7,Birman,7,Birman,True
 Bombay_100.jpg,8,Bombay,8,Bombay,True
 Bombay_104.jpg,8,Bombay,8,Bombay,True
 Bombay_105.jpg,8,Bombay,8,Bombay,True
@@ -135,7 +135,7 @@ english_setter_122.jpg,14,english_setter,14,english_setter,True
 english_setter_124.jpg,14,english_setter,14,english_setter,True
 english_setter_128.jpg,14,english_setter,14,english_setter,True
 english_setter_130.jpg,14,english_setter,14,english_setter,True
-english_setter_133.jpg,14,english_setter,14,english_setter,True
+english_setter_133.jpg,14,english_setter,2,american_bulldog,False
 english_setter_134.jpg,14,english_setter,14,english_setter,True
 english_setter_137.jpg,14,english_setter,14,english_setter,True
 english_setter_138.jpg,14,english_setter,14,english_setter,True
@@ -246,7 +246,7 @@ pomeranian_101.jpg,25,pomeranian,25,pomeranian,True
 pomeranian_105.jpg,25,pomeranian,25,pomeranian,True
 pomeranian_110.jpg,25,pomeranian,25,pomeranian,True
 pomeranian_111.jpg,25,pomeranian,25,pomeranian,True
-pomeranian_116.jpg,25,pomeranian,24,Persian,False
+pomeranian_116.jpg,25,pomeranian,7,Birman,False
 pomeranian_118.jpg,25,pomeranian,25,pomeranian,True
 pomeranian_122.jpg,25,pomeranian,25,pomeranian,True
 pomeranian_128.jpg,25,pomeranian,25,pomeranian,True
@@ -278,7 +278,7 @@ Ragdoll_141.jpg,27,Ragdoll,7,Birman,False
 Ragdoll_146.jpg,27,Ragdoll,7,Birman,False
 Russian_Blue_103.jpg,28,Russian_Blue,32,shiba_inu,False
 Russian_Blue_10.jpg,28,Russian_Blue,12,Egyptian_Mau,False
-Russian_Blue_115.jpg,28,Russian_Blue,1,Abyssinian,False
+Russian_Blue_115.jpg,28,Russian_Blue,8,Bombay,False
 Russian_Blue_119.jpg,28,Russian_Blue,6,Bengal,False
 Russian_Blue_120.jpg,28,Russian_Blue,28,Russian_Blue,True
 Russian_Blue_124.jpg,28,Russian_Blue,28,Russian_Blue,True
@@ -331,7 +331,7 @@ shiba_inu_131.jpg,32,shiba_inu,32,shiba_inu,True
 shiba_inu_134.jpg,32,shiba_inu,32,shiba_inu,True
 shiba_inu_136.jpg,32,shiba_inu,32,shiba_inu,True
 shiba_inu_142.jpg,32,shiba_inu,32,shiba_inu,True
-Siamese_100.jpg,33,Siamese,33,Siamese,True
+Siamese_100.jpg,33,Siamese,7,Birman,False
 Siamese_103.jpg,33,Siamese,7,Birman,False
 Siamese_106.jpg,33,Siamese,33,Siamese,True
 Siamese_127.jpg,33,Siamese,33,Siamese,True
@@ -339,7 +339,7 @@ Siamese_130.jpg,33,Siamese,33,Siamese,True
 Siamese_135.jpg,33,Siamese,33,Siamese,True
 Siamese_141.jpg,33,Siamese,33,Siamese,True
 Siamese_145.jpg,33,Siamese,33,Siamese,True
-Siamese_151.jpg,33,Siamese,33,Siamese,True
+Siamese_151.jpg,33,Siamese,7,Birman,False
 Sphynx_103.jpg,34,Sphynx,34,Sphynx,True
 Sphynx_114.jpg,34,Sphynx,28,Russian_Blue,False
 Sphynx_119.jpg,34,Sphynx,34,Sphynx,True
@@ -374,11 +374,11 @@ yorkshire_terrier_135.jpg,37,yorkshire_terrier,37,yorkshire_terrier,True
 yorkshire_terrier_136.jpg,37,yorkshire_terrier,37,yorkshire_terrier,True
 Abyssinian_149.jpg,1,Abyssinian,21,Maine_Coon,False
 Abyssinian_155.jpg,1,Abyssinian,1,Abyssinian,True
-Abyssinian_156.jpg,1,Abyssinian,6,Bengal,False
+Abyssinian_156.jpg,1,Abyssinian,1,Abyssinian,True
 Abyssinian_159.jpg,1,Abyssinian,1,Abyssinian,True
 Abyssinian_168.jpg,1,Abyssinian,1,Abyssinian,True
 Abyssinian_170.jpg,1,Abyssinian,28,Russian_Blue,False
-Abyssinian_179.jpg,1,Abyssinian,28,Russian_Blue,False
+Abyssinian_179.jpg,1,Abyssinian,12,Egyptian_Mau,False
 Abyssinian_181.jpg,1,Abyssinian,10,British_Shorthair,False
 Abyssinian_182.jpg,1,Abyssinian,12,Egyptian_Mau,False
 Abyssinian_183.jpg,1,Abyssinian,28,Russian_Blue,False
@@ -430,7 +430,7 @@ Bengal_168.jpg,6,Bengal,6,Bengal,True
 Bengal_173.jpg,6,Bengal,12,Egyptian_Mau,False
 Bengal_175.jpg,6,Bengal,12,Egyptian_Mau,False
 Bengal_179.jpg,6,Bengal,12,Egyptian_Mau,False
-Bengal_182.jpg,6,Bengal,12,Egyptian_Mau,False
+Bengal_182.jpg,6,Bengal,6,Bengal,True
 Bengal_187.jpg,6,Bengal,12,Egyptian_Mau,False
 Birman_149.jpg,7,Birman,33,Siamese,False
 Birman_152.jpg,7,Birman,7,Birman,True
@@ -455,11 +455,11 @@ Bombay_193.jpg,8,Bombay,8,Bombay,True
 Bombay_19.jpg,8,Bombay,8,Bombay,True
 boxer_146.jpg,9,boxer,9,boxer,True
 boxer_14.jpg,9,boxer,9,boxer,True
-boxer_150.jpg,9,boxer,32,shiba_inu,False
+boxer_150.jpg,9,boxer,16,great_pyrenees,False
 boxer_155.jpg,9,boxer,2,american_bulldog,False
 boxer_160.jpg,9,boxer,9,boxer,True
 boxer_168.jpg,9,boxer,9,boxer,True
-boxer_172.jpg,9,boxer,29,saint_bernard,False
+boxer_172.jpg,9,boxer,9,boxer,True
 boxer_179.jpg,9,boxer,9,boxer,True
 boxer_182.jpg,9,boxer,2,american_bulldog,False
 boxer_186.jpg,9,boxer,9,boxer,True
@@ -469,13 +469,13 @@ British_Shorthair_15.jpg,10,British_Shorthair,8,Bombay,False
 British_Shorthair_161.jpg,10,British_Shorthair,10,British_Shorthair,True
 British_Shorthair_162.jpg,10,British_Shorthair,10,British_Shorthair,True
 British_Shorthair_165.jpg,10,British_Shorthair,28,Russian_Blue,False
-British_Shorthair_168.jpg,10,British_Shorthair,10,British_Shorthair,True
+British_Shorthair_168.jpg,10,British_Shorthair,28,Russian_Blue,False
 British_Shorthair_16.jpg,10,British_Shorthair,24,Persian,False
 British_Shorthair_176.jpg,10,British_Shorthair,1,Abyssinian,False
 British_Shorthair_180.jpg,10,British_Shorthair,1,Abyssinian,False
 British_Shorthair_189.jpg,10,British_Shorthair,10,British_Shorthair,True
 British_Shorthair_195.jpg,10,British_Shorthair,7,Birman,False
-British_Shorthair_200.jpg,10,British_Shorthair,10,British_Shorthair,True
+British_Shorthair_200.jpg,10,British_Shorthair,34,Sphynx,False
 British_Shorthair_204.jpg,10,British_Shorthair,10,British_Shorthair,True
 chihuahua_146.jpg,11,chihuahua,22,miniature_pinscher,False
 chihuahua_154.jpg,11,chihuahua,11,chihuahua,True
@@ -575,7 +575,7 @@ Maine_Coon_160.jpg,21,Maine_Coon,21,Maine_Coon,True
 Maine_Coon_161.jpg,21,Maine_Coon,29,saint_bernard,False
 Maine_Coon_192.jpg,21,Maine_Coon,21,Maine_Coon,True
 Maine_Coon_195.jpg,21,Maine_Coon,21,Maine_Coon,True
-Maine_Coon_196.jpg,21,Maine_Coon,21,Maine_Coon,True
+Maine_Coon_196.jpg,21,Maine_Coon,24,Persian,False
 Maine_Coon_206.jpg,21,Maine_Coon,21,Maine_Coon,True
 Maine_Coon_207.jpg,21,Maine_Coon,21,Maine_Coon,True
 Maine_Coon_210.jpg,21,Maine_Coon,21,Maine_Coon,True
@@ -666,7 +666,7 @@ samoyed_18.jpg,30,samoyed,30,samoyed,True
 scottish_terrier_153.jpg,31,scottish_terrier,31,scottish_terrier,True
 scottish_terrier_157.jpg,31,scottish_terrier,8,Bombay,False
 scottish_terrier_162.jpg,31,scottish_terrier,31,scottish_terrier,True
-shiba_inu_157.jpg,32,shiba_inu,7,Birman,False
+shiba_inu_157.jpg,32,shiba_inu,16,great_pyrenees,False
 shiba_inu_15.jpg,32,shiba_inu,32,shiba_inu,True
 shiba_inu_170.jpg,32,shiba_inu,32,shiba_inu,True
 shiba_inu_176.jpg,32,shiba_inu,32,shiba_inu,True
@@ -693,7 +693,7 @@ Sphynx_176.jpg,34,Sphynx,34,Sphynx,True
 Sphynx_182.jpg,34,Sphynx,34,Sphynx,True
 Sphynx_183.jpg,34,Sphynx,34,Sphynx,True
 Sphynx_184.jpg,34,Sphynx,1,Abyssinian,False
-Sphynx_185.jpg,34,Sphynx,1,Abyssinian,False
+Sphynx_185.jpg,34,Sphynx,34,Sphynx,True
 Sphynx_186.jpg,34,Sphynx,34,Sphynx,True
 Sphynx_190.jpg,34,Sphynx,11,chihuahua,False
 Sphynx_192.jpg,34,Sphynx,34,Sphynx,True

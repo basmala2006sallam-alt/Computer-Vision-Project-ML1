@@ -1,14 +1,14 @@
 import cv2
 import numpy as np
 
-from sklearn.cluster import MiniBatchKMeans
+from sklearn.cluster import KMeans
 
 
 IMAGE_SIZE = 224
 
 SIFT_DIMENSION = 128
 
-MAX_TRAIN_DESCRIPTORS = 100
+MAX_TRAIN_DESCRIPTORS = 20
 
 VOCABULARY_SIZES = (100, 200, 500)
 
@@ -143,15 +143,15 @@ def build_vocabulary(
     if len(training_descriptors) < vocabulary_size:
         raise ValueError("Not enough TRAIN descriptors")
 
-    model = MiniBatchKMeans(
+    model = KMeans(
         n_clusters=vocabulary_size,
         init="k-means++",
-        batch_size=4096,
+        algorithm="lloyd",
         max_iter=100,
-        max_no_improvement=10,
-        n_init=3,
+        tol=1e-4,
+        n_init=1,
         random_state=seed,
-        compute_labels=False
+        verbose=1
     )
 
     model.fit(training_descriptors)

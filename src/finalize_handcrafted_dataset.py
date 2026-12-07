@@ -96,6 +96,7 @@ def load_selected_configuration():
 
     assert saved_config == asdict(config)
 
+    selection["feature_directory"] = source_dir.relative_to(ROOT).as_posix()
     return config, source_dir, selection
 
 
