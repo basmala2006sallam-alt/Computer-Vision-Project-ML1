@@ -1,0 +1,5 @@
+Model,Run,VAL Accuracy (%),TEST Accuracy (%),VAL Macro-F1,TEST Macro-F1,Total Parameters,Trainable Parameters,Checkpoint Size (MiB),Training Time (s),Inference Time (ms/image),Correct TEST Predictions,Incorrect TEST Predictions
+EfficientNet-B0,efficientnet_b0_trial_04,93.750000,90.433361,0.937666,0.901759,4054945,3203137,15.754449,392.616657,3.429858,3318,351
+Swin-Tiny,swin_tiny_trial_02,95.380435,93.758517,0.953984,0.936558,27547807,14213845,105.370310,636.481686,2.713989,3440,229
+ConvNeXt-Tiny Before Tuning,convnext_tiny_trial_04,96.195652,93.704007,0.962135,0.935921,27848581,26317861,106.298530,471.171046,3.040325,3438,231
+ConvNeXt-Tiny After Tuning,convnext_tiny_random_30,96.603261,93.731262,0.966280,0.936770,27848581,14319397,106.298530,482.730112,2.371942,3439,230

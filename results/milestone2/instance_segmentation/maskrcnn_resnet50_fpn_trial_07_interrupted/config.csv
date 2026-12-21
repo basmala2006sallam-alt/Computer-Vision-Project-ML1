@@ -1,0 +1,2 @@
+model_name,num_classes,pretrained,min_size,max_size,trainable_backbone_layers,learning_rate,weight_decay,batch_size,gradient_accumulation_steps,max_epochs,patience,num_workers,mixed_precision,seed
+maskrcnn_resnet50_fpn,2,True,800,1333,3,0.0001,0.0001,1,8,20,5,0,True,42

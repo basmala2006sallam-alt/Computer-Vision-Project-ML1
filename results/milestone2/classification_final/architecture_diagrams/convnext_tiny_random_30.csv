@@ -1,0 +1,15 @@
+stage,input_shape,output_shape,total_parameters,trainable_parameters,status
+Stem convolution,"(3, 224, 224)","(96, 56, 56)",4896,0,Frozen
+ConvNeXt stage 1,"(96, 56, 56)","(96, 56, 56)",237888,0,Frozen
+Downsampling 1,"(96, 56, 56)","(192, 28, 28)",74112,0,Frozen
+ConvNeXt stage 2,"(192, 28, 28)","(192, 28, 28)",918144,0,Frozen
+Downsampling 2,"(192, 28, 28)","(384, 14, 14)",295680,0,Frozen
+ConvNeXt stage 3,"(384, 14, 14)","(384, 14, 14)",10817280,0,Frozen
+Downsampling 3,"(384, 14, 14)","(768, 7, 7)",1181184,0,Frozen
+ConvNeXt stage 4,"(768, 7, 7)","(768, 7, 7)",14289408,14289408,Fine-tuned
+Global average pooling,"(768, 7, 7)","(768, 1, 1)",0,0,Operation
+Layer normalization,"(768, 1, 1)","(768, 1, 1)",1536,1536,Fine-tuned
+Flatten,"(768, 1, 1)","(768,)",0,0,Operation
+Dropout,"(768,)","(768,)",0,0,Operation
+Linear classifier,"(768,)","(37,)",28453,28453,New head
+Argmax - predicted breed,"(37,)",1 of 37 classes,0,0,Operation

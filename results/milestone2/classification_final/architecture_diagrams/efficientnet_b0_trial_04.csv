@@ -1,0 +1,13 @@
+stage,input_shape,output_shape,total_parameters,trainable_parameters,status
+Stem convolution,"(3, 224, 224)","(32, 112, 112)",928,0,Frozen
+MBConv stage 1,"(32, 112, 112)","(16, 112, 112)",1448,0,Frozen
+MBConv stage 2,"(16, 112, 112)","(24, 56, 56)",16714,0,Frozen
+MBConv stage 3,"(24, 56, 56)","(40, 28, 28)",46640,0,Frozen
+MBConv stage 4,"(40, 28, 28)","(80, 14, 14)",242930,0,Frozen
+MBConv stage 5,"(80, 14, 14)","(112, 14, 14)",543148,0,Frozen
+MBConv stage 6,"(112, 14, 14)","(192, 7, 7)",2026348,2026348,Fine-tuned
+MBConv stage 7,"(192, 7, 7)","(320, 7, 7)",717232,717232,Fine-tuned
+Final convolution,"(320, 7, 7)","(1280, 7, 7)",412160,412160,Fine-tuned
+Global average pooling,"(1280, 7, 7)","(1280, 1, 1)",0,0,Operation
+Flatten + Dropout + Linear classifier,"(1280,)","(37,)",47397,47397,New head
+Argmax - predicted breed,"(37,)",1 of 37 classes,0,0,Operation

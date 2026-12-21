@@ -1,0 +1,2 @@
+model_name,num_classes,dropout,unfreeze_stages,pretrained,learning_rate,batch_size,weight_decay,label_smoothing,max_epochs,patience,num_workers,mixed_precision,seed
+convnext_tiny,37,0.2,2,True,0.0003,16,0.0001,0.0,20,5,0,True,42

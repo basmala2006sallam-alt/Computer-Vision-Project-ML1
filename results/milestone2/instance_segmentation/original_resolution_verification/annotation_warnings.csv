@@ -1,0 +1,8 @@
+split,filename,image_id,height,width,aspect_ratio,number_of_objects,mask_area_pixels,box_area_pixels,original_empty_mask,empty_mask_at_256,object_lost_after_resize,semantic_mask_match
+TRAIN,saint_bernard_108.jpg,1115,333,500,1.5015015015015014,0,0,0.0,True,True,False,True
+TRAIN,Egyptian_Mau_162.jpg,1918,2448,3264,1.3333333333333333,0,0,0.0,True,True,False,True
+TRAIN,Egyptian_Mau_165.jpg,1921,1920,2560,1.3333333333333333,0,0,0.0,True,True,False,True
+TRAIN,Egyptian_Mau_196.jpg,1945,2606,1886,0.7237145049884881,0,0,0.0,True,True,False,True
+TRAIN,leonberger_18.jpg,2262,500,263,0.526,0,0,0.0,True,True,False,True
+TRAIN,miniature_pinscher_14.jpg,2308,500,375,0.75,0,0,0.0,True,True,False,True
+TRAIN,saint_bernard_15.jpg,2600,375,500,1.3333333333333333,0,0,0.0,True,True,False,True

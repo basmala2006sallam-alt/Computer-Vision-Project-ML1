@@ -1,0 +1,8 @@
+split,filename,image_id
+TRAIN,saint_bernard_108.jpg,1115
+TRAIN,Egyptian_Mau_162.jpg,1918
+TRAIN,Egyptian_Mau_165.jpg,1921
+TRAIN,Egyptian_Mau_196.jpg,1945
+TRAIN,leonberger_18.jpg,2262
+TRAIN,miniature_pinscher_14.jpg,2308
+TRAIN,saint_bernard_15.jpg,2600

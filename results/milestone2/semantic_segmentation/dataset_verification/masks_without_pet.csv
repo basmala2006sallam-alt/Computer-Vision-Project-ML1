@@ -1,0 +1,8 @@
+split,filename,pet_pixels,background_pixels,border_pixels,all_background
+TRAIN,saint_bernard_108.jpg,0,65536,0,True
+TRAIN,Egyptian_Mau_162.jpg,0,65536,0,True
+TRAIN,Egyptian_Mau_165.jpg,0,65536,0,True
+TRAIN,Egyptian_Mau_196.jpg,0,65536,0,True
+TRAIN,leonberger_18.jpg,0,65536,0,True
+TRAIN,miniature_pinscher_14.jpg,0,65536,0,True
+TRAIN,saint_bernard_15.jpg,0,65536,0,True

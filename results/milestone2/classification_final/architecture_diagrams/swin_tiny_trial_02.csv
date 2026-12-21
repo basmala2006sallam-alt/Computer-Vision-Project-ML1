@@ -1,0 +1,15 @@
+stage,input_shape,output_shape,total_parameters,trainable_parameters,status
+Patch embedding,"(3, 224, 224)","(56, 56, 96)",4896,0,Frozen
+Swin Transformer stage 1,"(56, 56, 96)","(56, 56, 96)",224694,0,Frozen
+Patch merging 1,"(56, 56, 96)","(28, 28, 192)",74496,0,Frozen
+Swin Transformer stage 2,"(28, 28, 192)","(28, 28, 192)",891756,0,Frozen
+Patch merging 2,"(28, 28, 192)","(14, 14, 384)",296448,0,Frozen
+Swin Transformer stage 3,"(14, 14, 384)","(14, 14, 384)",10658952,0,Frozen
+Patch merging 3,"(14, 14, 384)","(7, 7, 768)",1182720,0,Frozen
+Swin Transformer stage 4,"(7, 7, 768)","(7, 7, 768)",14183856,14183856,Fine-tuned
+Layer normalization,"(7, 7, 768)","(7, 7, 768)",1536,1536,Fine-tuned
+Permute NHWC to NCHW,"(7, 7, 768)","(768, 7, 7)",0,0,Operation
+Global average pooling,"(768, 7, 7)","(768, 1, 1)",0,0,Operation
+Flatten,"(768, 1, 1)","(768,)",0,0,Operation
+Dropout + Linear classifier,"(768,)","(37,)",28453,28453,New head
+Argmax - predicted breed,"(37,)",1 of 37 classes,0,0,Operation

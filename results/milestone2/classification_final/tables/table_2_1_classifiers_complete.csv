@@ -1,0 +1,6 @@
+Model,Run,VAL Accuracy (%),TEST Accuracy (%),VAL Macro-F1,TEST Macro-F1,Total Parameters,Trainable Parameters,Checkpoint Size (MiB),Estimated FP32 Parameter Size (MiB),Stored TRAIN Features (MiB),Training Time (s),Inference Time (ms/image),Feature Processing (ms/image),Combined Measured Components (ms/image),Timing Scope,Correct TEST Predictions,Incorrect TEST Predictions
+ML1 ViT-B/16 + KNN,backbone_knn_k9_cosine,91.03260869565217,89.69746524938675,0.9086870505103792,0.8947441696605178,85798656,0,,327.2958984375,8.625,,0.4141225129440549,18.799563205387706,19.21368571833176,CPU KNN on cached features,3291,378
+EfficientNet-B0,efficientnet_b0_trial_04,93.75,90.433361,0.937666,0.901759,4054945,3203137,15.754449,,,392.616657,3.429858,,,"GPU FP16 autocast forward, batch 16",3318,351
+Swin-Tiny,swin_tiny_trial_02,95.380435,93.758517,0.953984,0.936558,27547807,14213845,105.37031,,,636.481686,2.713989,,,"GPU FP16 autocast forward, batch 16",3440,229
+ConvNeXt-Tiny Before Tuning,convnext_tiny_trial_04,96.195652,93.704007,0.962135,0.935921,27848581,26317861,106.29853,,,471.171046,3.040325,,,"GPU FP16 autocast forward, batch 16",3438,231
+ConvNeXt-Tiny After Tuning,convnext_tiny_random_30,96.603261,93.731262,0.96628,0.93677,27848581,14319397,106.29853,,,482.730112,2.371942,,,"GPU FP16 autocast forward, batch 16",3439,230

@@ -1,0 +1,13 @@
+stage,channels,height,width,training_status
+Input RGB,3,256,256,Input
+Encoder Stem,64,128,128,Pretrained fine-tuned
+ResNet Layer 1,64,64,64,Pretrained fine-tuned
+ResNet Layer 2,128,32,32,Pretrained fine-tuned
+ResNet Layer 3,256,16,16,Pretrained fine-tuned
+ResNet Layer 4,512,8,8,Pretrained fine-tuned
+Decoder Block 1,256,16,16,New trainable layers
+Decoder Block 2,128,32,32,New trainable layers
+Decoder Block 3,64,64,64,New trainable layers
+Decoder Block 4,32,128,128,New trainable layers
+Decoder Block 5,16,256,256,New trainable layers
+Segmentation Head,3,256,256,New trainable head

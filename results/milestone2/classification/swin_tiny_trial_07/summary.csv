@@ -1,0 +1,2 @@
+model,run_name,best_epoch,best_val_accuracy,epochs_completed,total_parameters,trainable_parameters,frozen_parameters,training_time_s,checkpoint_size_mb,checkpoint_path
+swin_tiny,swin_tiny_trial_07,10,0.9497282608695652,15,27547807,14213845,13333962,479.8097830999759,105.37030982971191,C:\Users\Basmala\Desktop\basmala folder\computer-vision-project\checkpoints\milestone2\classification\swin_tiny_trial_07\best_model.pth

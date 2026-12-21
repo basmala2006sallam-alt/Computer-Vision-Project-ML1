@@ -1,0 +1,8 @@
+filename,predicted_mask,pet_intersection_pixels,pet_union_pixels,predicted_pet_pixels,ground_truth_pet_pixels,pet_iou
+Egyptian_Mau_20.jpg,Egyptian_Mau_20.png,0,24829,24829,0,0.0
+japanese_chin_199.jpg,japanese_chin_199.png,0,48557,48557,0,0.0
+keeshond_7.jpg,keeshond_7.png,0,53033,53033,0,0.0
+Persian_259.jpg,Persian_259.png,0,51755,51755,0,0.0
+saint_bernard_60.jpg,saint_bernard_60.png,0,6303,6303,0,0.0
+saint_bernard_78.jpg,saint_bernard_78.png,0,21688,21688,0,0.0
+wheaten_terrier_195.jpg,wheaten_terrier_195.png,0,2858,2858,0,0.0
