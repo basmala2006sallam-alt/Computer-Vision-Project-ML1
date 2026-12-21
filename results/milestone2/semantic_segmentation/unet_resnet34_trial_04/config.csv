@@ -1,0 +1,2 @@
+model_name,num_classes,image_size,pretrained,freeze_encoder,learning_rate,weight_decay,batch_size,max_epochs,patience,num_workers,mixed_precision,seed
+unet_resnet34,3,256,True,False,0.001,0.0001,16,20,5,0,True,42

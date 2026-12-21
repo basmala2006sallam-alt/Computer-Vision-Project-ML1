@@ -1,0 +1,4 @@
+component,total,trainable,frozen,trainable_percentage,initialization
+encoder,21284672,21284672,0,100.0,ImageNet pretrained
+decoder,3151552,3151552,0,100.0,New initialization
+segmentation_head,435,435,0,100.0,New initialization

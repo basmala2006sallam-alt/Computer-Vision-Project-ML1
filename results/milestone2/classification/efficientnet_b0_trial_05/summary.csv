@@ -1,0 +1,2 @@
+model,run_name,best_epoch,best_val_accuracy,epochs_completed,total_parameters,trainable_parameters,frozen_parameters,training_time_s,checkpoint_size_mb,checkpoint_path
+efficientnet_b0,efficientnet_b0_trial_05,5,0.9293478260869565,10,4054945,1176789,2878156,258.9675238999771,15.754448890686035,C:\Users\Basmala\Desktop\basmala folder\computer-vision-project\checkpoints\milestone2\classification\efficientnet_b0_trial_05\best_model.pth

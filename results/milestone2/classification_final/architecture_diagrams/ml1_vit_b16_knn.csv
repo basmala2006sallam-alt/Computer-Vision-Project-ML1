@@ -1,0 +1,6 @@
+stage,input_shape,output_shape,total_parameters,trainable_parameters,status
+Patch projection - 16 x 16 patches,"(3, 224, 224)","(768, 14, 14)",590592,0,Frozen
+Patch tokens + CLS token + Transformer encoder,"(197, 768)","(197, 768)",85207296,0,Frozen
+CLS embedding - original head removed,"(768,)","(768,)",0,0,Operation
+Feature standardization,"(768,)","(768,)",0,0,Operation
+"K-NN classifier - K=9, cosine distance","(768,)",1 of 37 classes,0,0,Operation

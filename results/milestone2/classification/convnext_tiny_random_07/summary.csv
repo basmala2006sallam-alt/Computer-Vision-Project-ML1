@@ -1,0 +1,2 @@
+model,run_name,best_epoch,best_val_accuracy,epochs_completed,total_parameters,trainable_parameters,frozen_parameters,training_time_s,checkpoint_size_mb,checkpoint_path
+convnext_tiny,convnext_tiny_random_07,14,0.9633152173913043,19,27848581,26317861,1530720,658.5184152000002,106.29852962493896,C:\Users\Basmala\Desktop\basmala folder\computer-vision-project\checkpoints\milestone2\classification\convnext_tiny_random_07\best_model.pth
