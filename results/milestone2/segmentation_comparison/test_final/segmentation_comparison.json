@@ -1,0 +1,22 @@
+{
+    "split": "test",
+    "number_of_images": 3669,
+    "comparison_resolution": 256,
+    "score_threshold": 0.5,
+    "mask_threshold": 0.5,
+    "semantic_run": "unet_resnet34_trial_01",
+    "instance_run": "maskrcnn_resnet50_fpn_trial_09",
+    "semantic_dataset_pet_iou": 0.8849250505865417,
+    "instance_dataset_pet_iou": 0.8852182357837661,
+    "semantic_mean_image_iou": 0.8708989469000049,
+    "instance_mean_image_iou": 0.8773135719192795,
+    "semantic_pipeline_time_ms": 11.447150476509641,
+    "instance_pipeline_time_ms": 56.88843782934058,
+    "semantic_undefined_image_ious": 0,
+    "instance_undefined_image_ious": 0,
+    "empty_ground_truth_images": 7,
+    "images_without_instance_detections": 0,
+    "ground_truth_agreement": 1.0,
+    "device": "cuda",
+    "gpu_name": "NVIDIA GeForce RTX 3050 Laptop GPU"
+}
